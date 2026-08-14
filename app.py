@@ -10,7 +10,7 @@ app = Flask(__name__)
 executor = ThreadPoolExecutor(max_workers=10)
 session = requests.Session()
 
-API_KEY = "STAR"                    
+API_KEY = "DORADO"                    
 BACKGROUND_FILENAME = "outfit.png"    
 IMAGE_TIMEOUT = 8                     
 CANVAS_SIZE = (800, 800)            
